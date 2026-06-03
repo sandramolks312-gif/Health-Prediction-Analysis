@@ -1,0 +1,201 @@
+glucose,haemoglobin,cholesterol,condition
+93,8.2,210,Anaemia Risk
+127,9.9,166,Diabetes Risk
+204,8.7,248,High Risk
+73,8.3,195,Anaemia Risk
+124,12.3,146,Healthy
+208,9.7,306,High Risk
+204,11.6,254,High Risk
+215,10.4,141,High Risk
+105,13.9,227,High Cholesterol Risk
+136,9.3,226,Diabetes Risk
+91,8.8,164,Anaemia Risk
+156,15.2,294,Diabetes Risk
+132,14.9,257,Diabetes Risk
+202,9.1,236,High Risk
+85,12.7,300,High Cholesterol Risk
+157,12.9,320,Diabetes Risk
+82,8.4,198,Anaemia Risk
+139,16.4,199,Diabetes Risk
+90,11.2,256,Anaemia Risk
+158,9.4,230,Diabetes Risk
+118,13.7,319,High Cholesterol Risk
+83,13.2,183,Healthy
+201,14.2,181,High Risk
+183,11.2,303,High Risk
+207,9.9,223,High Risk
+79,9.9,148,Anaemia Risk
+145,11.4,156,Diabetes Risk
+119,15.8,285,High Cholesterol Risk
+145,9.8,267,High Risk
+166,15.5,304,Diabetes Risk
+182,9.2,175,High Risk
+128,14.3,277,Diabetes Risk
+132,14.3,249,Diabetes Risk
+214,11.4,196,High Risk
+100,12.3,163,Healthy
+77,15.3,179,Healthy
+105,14.7,248,High Cholesterol Risk
+217,8.5,237,High Risk
+217,16.5,275,High Risk
+129,16.3,142,Diabetes Risk
+94,13.8,277,High Cholesterol Risk
+133,14.5,227,Diabetes Risk
+93,10.5,180,Anaemia Risk
+181,8.0,207,High Risk
+193,14.5,269,High Risk
+92,15.4,216,High Cholesterol Risk
+194,13.2,179,High Risk
+160,14.5,278,Diabetes Risk
+200,15.8,293,High Risk
+147,12.2,168,Diabetes Risk
+157,15.5,218,Diabetes Risk
+126,8.5,285,High Risk
+85,8.7,264,High Risk
+82,16.3,276,High Cholesterol Risk
+97,9.1,261,High Risk
+205,9.4,275,High Risk
+220,11.6,194,High Risk
+203,14.4,316,High Risk
+116,14.1,242,High Cholesterol Risk
+160,11.7,272,Diabetes Risk
+180,9.0,197,Diabetes Risk
+81,10.9,290,High Risk
+206,10.0,196,High Risk
+66,8.6,301,High Risk
+80,9.9,148,Anaemia Risk
+149,8.6,200,Diabetes Risk
+136,13.7,194,Diabetes Risk
+203,9.1,286,High Risk
+212,12.0,261,High Risk
+169,9.6,164,Diabetes Risk
+175,11.0,245,Diabetes Risk
+184,15.3,153,High Risk
+90,8.5,226,Anaemia Risk
+92,10.1,188,Anaemia Risk
+202,11.8,248,High Risk
+111,10.4,203,Anaemia Risk
+84,11.8,280,Anaemia Risk
+90,8.4,278,High Risk
+68,16.2,200,Healthy
+107,11.5,263,Anaemia Risk
+119,15.3,155,Healthy
+107,11.2,239,Anaemia Risk
+132,15.9,256,Diabetes Risk
+138,11.6,282,Diabetes Risk
+189,9.3,215,High Risk
+120,16.2,288,High Cholesterol Risk
+203,8.5,220,High Risk
+79,8.4,262,High Risk
+193,15.8,275,High Risk
+105,8.5,270,High Risk
+85,15.2,157,Healthy
+217,8.6,200,High Risk
+168,9.0,285,High Risk
+128,12.9,150,Diabetes Risk
+85,11.6,289,Anaemia Risk
+209,12.4,206,High Risk
+117,13.7,220,High Cholesterol Risk
+126,10.3,173,Anaemia Risk
+141,11.9,158,Diabetes Risk
+67,11.9,284,Anaemia Risk
+90,8.6,194,Anaemia Risk
+194,10.3,229,High Risk
+82,15.5,234,High Cholesterol Risk
+137,9.3,279,High Risk
+142,13.2,307,Diabetes Risk
+200,8.1,281,High Risk
+141,15.9,166,Diabetes Risk
+99,10.2,167,Anaemia Risk
+206,9.3,212,High Risk
+219,9.8,227,High Risk
+117,13.8,207,High Cholesterol Risk
+194,12.2,153,High Risk
+88,13.4,210,High Cholesterol Risk
+76,8.0,173,Anaemia Risk
+132,9.4,253,Diabetes Risk
+206,14.0,283,High Risk
+67,9.0,316,High Risk
+103,12.6,234,High Cholesterol Risk
+214,12.7,250,High Risk
+97,8.4,233,Anaemia Risk
+75,15.6,193,Healthy
+128,13.7,230,Diabetes Risk
+208,15.5,244,High Risk
+104,15.9,200,Healthy
+106,16.3,185,Healthy
+170,8.2,225,Diabetes Risk
+170,14.8,203,Diabetes Risk
+133,9.4,319,High Risk
+92,11.3,149,Anaemia Risk
+185,9.9,257,High Risk
+154,10.6,198,Diabetes Risk
+122,8.2,189,Anaemia Risk
+167,10.8,157,Diabetes Risk
+136,11.0,270,Diabetes Risk
+167,13.8,277,Diabetes Risk
+149,16.0,169,Diabetes Risk
+131,9.5,207,Diabetes Risk
+74,8.9,251,Anaemia Risk
+153,14.2,220,Diabetes Risk
+176,13.2,270,Diabetes Risk
+94,11.3,287,Anaemia Risk
+113,10.2,251,Anaemia Risk
+65,12.4,277,High Cholesterol Risk
+115,11.1,157,Anaemia Risk
+149,13.3,309,Diabetes Risk
+96,14.1,216,High Cholesterol Risk
+194,10.6,244,High Risk
+148,11.4,215,Diabetes Risk
+206,9.1,247,High Risk
+162,13.8,184,Diabetes Risk
+210,10.6,280,High Risk
+65,10.6,193,Anaemia Risk
+175,14.7,295,Diabetes Risk
+147,12.0,253,Diabetes Risk
+119,12.3,183,Healthy
+86,10.4,309,High Risk
+150,8.8,200,Diabetes Risk
+144,9.9,190,Diabetes Risk
+102,8.2,202,Anaemia Risk
+186,13.2,158,High Risk
+181,11.5,301,High Risk
+212,9.7,318,High Risk
+163,12.2,202,Diabetes Risk
+102,13.6,141,Healthy
+92,14.6,196,Healthy
+110,14.8,318,High Cholesterol Risk
+197,11.9,282,High Risk
+128,15.8,171,Diabetes Risk
+181,9.1,258,High Risk
+200,16.4,292,High Risk
+146,16.1,253,Diabetes Risk
+194,11.6,280,High Risk
+179,15.6,261,Diabetes Risk
+180,10.2,203,Diabetes Risk
+135,14.5,273,Diabetes Risk
+189,13.3,210,High Risk
+177,8.7,213,Diabetes Risk
+125,10.3,221,Anaemia Risk
+203,8.7,178,High Risk
+124,11.3,179,Anaemia Risk
+119,8.5,244,Anaemia Risk
+149,12.6,246,Diabetes Risk
+80,9.8,247,Anaemia Risk
+164,15.7,289,Diabetes Risk
+70,15.3,287,High Cholesterol Risk
+162,12.1,230,Diabetes Risk
+141,14.4,247,Diabetes Risk
+202,14.4,279,High Risk
+219,15.6,264,High Risk
+121,10.3,264,High Risk
+72,11.3,311,Anaemia Risk
+168,14.2,259,Diabetes Risk
+97,16.3,276,High Cholesterol Risk
+71,15.7,291,High Cholesterol Risk
+209,13.6,161,High Risk
+174,9.2,258,Diabetes Risk
+111,8.4,237,Anaemia Risk
+148,9.8,223,Diabetes Risk
+151,14.5,237,Diabetes Risk
+136,14.4,247,Diabetes Risk
